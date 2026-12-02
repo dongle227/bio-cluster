@@ -1,0 +1,83 @@
+{
+  "files": [
+    {
+      "file": "archive/original_layout/ST_Motif_NCut_Sinkhorn_20261119/e3_no_motif_seeds123_20261121/study.py",
+      "original": "ST_Motif_NCut_Sinkhorn_20261119/e3_no_motif_seeds123_20261121/study.py",
+      "sha256": "1d169b162565861887a85f43229d0c54f8b7bf642fcad99a93916e3ae0d8a18b",
+      "lines": 254
+    },
+    {
+      "file": "archive/original_layout/ST_Motif_NCut_Sinkhorn_20261119/e3_no_motif_seeds123_20261121/initialize_once.R",
+      "original": "ST_Motif_NCut_Sinkhorn_20261119/e3_no_motif_seeds123_20261121/initialize_once.R",
+      "sha256": "0a8bcd9efb73a712ec5883ff266f4965e3f65f74e0a0a0fa6b636fc48b927954",
+      "lines": 18
+    },
+    {
+      "file": "archive/original_layout/ST_Motif_NCut_Sinkhorn_20261119/e3_no_motif_seeds123_20261121/report.py",
+      "original": "ST_Motif_NCut_Sinkhorn_20261119/e3_no_motif_seeds123_20261121/report.py",
+      "sha256": "d7f0b94e282e72e2a21dedcee612856a0ca22313077ded4eea3411cb6de4ab3e",
+      "lines": 137
+    },
+    {
+      "file": "archive/original_layout/ST_Motif_NCut_Sinkhorn_20261119/run.py",
+      "original": "ST_Motif_NCut_Sinkhorn_20261119/run.py",
+      "sha256": "38c74473eaf2146fe4aec65f4912dc188ccf80d76908a7ae6af3291fb125898e",
+      "lines": 346
+    },
+    {
+      "file": "archive/original_layout/ST_Motif_NCut_Sinkhorn_20261119/objectives.py",
+      "original": "ST_Motif_NCut_Sinkhorn_20261119/objectives.py",
+      "sha256": "ad17bdbeee989997bcb9b6f713e469effb44b883955d5be8b57f33c0a279e56a",
+      "lines": 141
+    },
+    {
+      "file": "archive/original_layout/ST_Motif_NCut_Sinkhorn_20261119/cluster.R",
+      "original": "ST_Motif_NCut_Sinkhorn_20261119/cluster.R",
+      "sha256": "7d813e9c4a3f31b47eccd698113590c6de4ebf05bbee0be2d5fe0e11f1656444",
+      "lines": 33
+    },
+    {
+      "file": "archive/original_layout/ST_Motif_NCut_Sinkhorn_20261119/e3_motif_factorial_20261121/study.py",
+      "original": "ST_Motif_NCut_Sinkhorn_20261119/e3_motif_factorial_20261121/study.py",
+      "sha256": "a3c8d178539f71d175097777b5920096c449959df2d305a4dfd3fd1472338e28",
+      "lines": 285
+    },
+    {
+      "file": "archive/original_layout/ST_Motif_NCut_Sinkhorn_20261119/e3_motif_factorial_20261121/initialize_once.R",
+      "original": "ST_Motif_NCut_Sinkhorn_20261119/e3_motif_factorial_20261121/initialize_once.R",
+      "sha256": "27b71650af2f1459a9b0f638006e8a0b7f675cce368b0195127d68d900140783",
+      "lines": 17
+    },
+    {
+      "file": "archive/original_layout/SpotGene_Motif_20261118/model.py",
+      "original": "SpotGene_Motif_20261118/model.py",
+      "sha256": "7f903c16d2049970741e5c4561f623ac6c1a32408bb7a11cffe76519169595c2",
+      "lines": 32
+    },
+    {
+      "file": "archive/original_layout/SpotGene_Motif_20261118/experiment.py",
+      "original": "SpotGene_Motif_20261118/experiment.py",
+      "sha256": "509c8e3f5a95fa2ab70ec2ea561aee249a5e855bb81b9172312c7b6c497f6c6a",
+      "lines": 324
+    },
+    {
+      "file": "archive/original_layout/SpotGene_Motif_20261118/motif.py",
+      "original": "SpotGene_Motif_20261118/motif.py",
+      "sha256": "aaacc428355a1816ca2aef2ad77a693cc7d4743b9786f47243721eba644ce148",
+      "lines": 212
+    },
+    {
+      "file": "archive/original_layout/SpotGene_Motif_20261118/evaluate.py",
+      "original": "SpotGene_Motif_20261118/evaluate.py",
+      "sha256": "bf88a2b80e29dd176dccb23d4c956d8861bacf8646ce69e51057f3e68583f496",
+      "lines": 217
+    },
+    {
+      "file": "archive/original_layout/BIPHY_20261108/core.py",
+      "original": "BIPHY_20261108/core.py",
+      "sha256": "d0dd9ffd0a43884b08a7b5c8ef7b1b1d63992b8d2eede1a557940b5345f29ce1",
+      "lines": 258
+    }
+  ],
+  "total_lines": 2274
+}

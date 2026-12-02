@@ -1,0 +1,634 @@
+{
+  "repository": "dongle227/bio-cluster",
+  "tag": "dlpfc12-data-v1",
+  "created": "2026-12-02",
+  "contents": "12 original raw-count DLPFC H5ADs, frozen SVG2000 inputs, offline labels, fixed spatial graphs",
+  "layout_root": "data",
+  "total_bytes": 464166118,
+  "assets": [
+    {
+      "slice": "151507",
+      "name": "dlpfc-151507-ncut-ot-e3.zip",
+      "size": 36874245,
+      "sha256": "6f57f469cb5e34d31dfaf3cf3176544bb70ca0063ebdac52ad2b4b3d46eed5db",
+      "spots": 4226,
+      "labeled_spots": 4221,
+      "clusters": 7,
+      "members": [
+        {
+          "path": "raw/DLPFC_151507.h5ad",
+          "size": 103638206,
+          "sha256": "b6126703d219af09a0102696505f7cbe7fc02545a2e082d220ce6669bc6cb688"
+        },
+        {
+          "path": "cache/151507_svg2000/X.npy",
+          "size": 33808128,
+          "sha256": "93c47ae2b100016dfa2f135dfd6dc849e5247fd00ec5ba23bb05f90015212f3c"
+        },
+        {
+          "path": "cache/151507_svg2000/B.npz",
+          "size": 4372431,
+          "sha256": "4a5031d1908f9d616f8bb58a7fcbf9cfa50f78ef5c6575b2f63b5c472ee98d7c"
+        },
+        {
+          "path": "cache/151507_svg2000/coords.npy",
+          "size": 67744,
+          "sha256": "1413b868524f9521c6a1e6a5d3af6d3411cfe9c804eb1f01855679d539c2f8e0"
+        },
+        {
+          "path": "cache/151507_svg2000/barcodes.npy",
+          "size": 304400,
+          "sha256": "5f7c3b3dec17d8ad84464467e5a28fc8c9334657a54a37046b7250910acb1ae1"
+        },
+        {
+          "path": "cache/151507_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "9d0fbd57d6a6e145dbf2fab6fdb36677cb623b202fd4413fe6e8ef8a947006ed"
+        },
+        {
+          "path": "labels/151507.csv",
+          "size": 116542,
+          "sha256": "170c5d8379b4b8a292727b538cd57b8e29ac455e08e5b594c6cf7245a7c910c5"
+        },
+        {
+          "path": "graphs/151507/weighted_positive.npz",
+          "size": 71512,
+          "sha256": "5ea0dec0bf2b49b0309869c11fa7a14022ef7c1f79fc51c71aebec1943f1f6b0"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151507-ncut-ot-e3.zip"
+    },
+    {
+      "slice": "151508",
+      "name": "dlpfc-151508-ncut-ot-e3.zip",
+      "size": 34713673,
+      "sha256": "6a1ca4548389eeca3249c2d2629e5c95b57326a221c483bb3464420eefb49b2b",
+      "spots": 4384,
+      "labeled_spots": 4381,
+      "clusters": 7,
+      "members": [
+        {
+          "path": "raw/DLPFC_151508.h5ad",
+          "size": 97757796,
+          "sha256": "ef75dd7f6be47128bcff65e9008726303838b3626586d88a37360af5e829f124"
+        },
+        {
+          "path": "cache/151508_svg2000/X.npy",
+          "size": 35072128,
+          "sha256": "6a973d54e13249700a2cd5b48bb59ca1a743e8aa017284ece2af2a5ead5fa4e0"
+        },
+        {
+          "path": "cache/151508_svg2000/B.npz",
+          "size": 4037304,
+          "sha256": "e7dbf75076299818d74528ab2c5ecd547c55445955ef82178483f5f67985b644"
+        },
+        {
+          "path": "cache/151508_svg2000/coords.npy",
+          "size": 70272,
+          "sha256": "49f125a8ebe2a954ee83daa87d0714a8122215867a40e8de3a7f5ad81df976c0"
+        },
+        {
+          "path": "cache/151508_svg2000/barcodes.npy",
+          "size": 315776,
+          "sha256": "bb0a8ce96620231255f3f965626b5c2e8a380da27e4e0e5612d4ad6aa51e0bda"
+        },
+        {
+          "path": "cache/151508_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "9308604ea9663e9e89caa0e9d8d8224cd2d975b0e342abb4237349895a4d5ade"
+        },
+        {
+          "path": "labels/151508.csv",
+          "size": 121750,
+          "sha256": "17cdd2e9d648a18c86d076f3d14189426c0575b8f8258373ddaa6ee07f241ad6"
+        },
+        {
+          "path": "graphs/151508/weighted_positive.npz",
+          "size": 74498,
+          "sha256": "a1f35699af2228b04f138e69a6c427fd37fc348a65cece3697c204795b981769"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151508-ncut-ot-e3.zip"
+    },
+    {
+      "slice": "151509",
+      "name": "dlpfc-151509-ncut-ot-e3.zip",
+      "size": 41085673,
+      "sha256": "6387c6dd5a36087ad6774f51097680277f6b0c6da33b6c16e4a4ed5232508f66",
+      "spots": 4789,
+      "labeled_spots": 4788,
+      "clusters": 7,
+      "members": [
+        {
+          "path": "raw/DLPFC_151509.h5ad",
+          "size": 110955233,
+          "sha256": "284082034ce4f0ac5ff7455497dc3a46a6a3f5ac68577b25c1239f37bbee51f1"
+        },
+        {
+          "path": "cache/151509_svg2000/X.npy",
+          "size": 38312128,
+          "sha256": "648c08b0cdbefb2c84727c12bad619aa7813d77e9b700037c3f678e353ec2d7b"
+        },
+        {
+          "path": "cache/151509_svg2000/B.npz",
+          "size": 4945110,
+          "sha256": "cbf5b177cf8ccf86046288e9b8c7a53cb433058b4d27630f424ffb2cd1d7b0f6"
+        },
+        {
+          "path": "cache/151509_svg2000/coords.npy",
+          "size": 76752,
+          "sha256": "6fda9f7289755295047cce0d816633b63b087a4809c6f3d379fa8a1f747639f8"
+        },
+        {
+          "path": "cache/151509_svg2000/barcodes.npy",
+          "size": 344936,
+          "sha256": "4a6e74e7b35dccc21606ae3af8ae42da8bac3a6a96d867c67d9343dbdecb24cb"
+        },
+        {
+          "path": "cache/151509_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "6dafdbec5f7f0b44cb559f85cc49c57194d7b0f1c06250292de8b411bb6ff426"
+        },
+        {
+          "path": "labels/151509.csv",
+          "size": 133274,
+          "sha256": "d81fd745c628a0b23bf68693a3d84ea375eb34317eda594b5ec6151e4ba367ed"
+        },
+        {
+          "path": "graphs/151509/weighted_positive.npz",
+          "size": 79478,
+          "sha256": "99672d056f58edd365dd91da67f6eb01118f461dce1e331f4c5963f98f52ceee"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151509-ncut-ot-e3.zip"
+    },
+    {
+      "slice": "151510",
+      "name": "dlpfc-151510-ncut-ot-e3.zip",
+      "size": 39189660,
+      "sha256": "5e04de8530ae208698d26d85e35b13a51d0e81f459c574a20b212735a95d5ed2",
+      "spots": 4634,
+      "labeled_spots": 4595,
+      "clusters": 7,
+      "members": [
+        {
+          "path": "raw/DLPFC_151510.h5ad",
+          "size": 106730998,
+          "sha256": "6da3f098d35aba3df624fc253ad43fdbba195c641bba59aa3765b20b3d844212"
+        },
+        {
+          "path": "cache/151510_svg2000/X.npy",
+          "size": 37072128,
+          "sha256": "675acd988a40c644b929b89233ecbfe591db84d8ea371441918b98bfea3af54d"
+        },
+        {
+          "path": "cache/151510_svg2000/B.npz",
+          "size": 4575032,
+          "sha256": "65c280c6807ed72aabd532157e52307c4b56553af3c7b65fbf400b84c8367ee6"
+        },
+        {
+          "path": "cache/151510_svg2000/coords.npy",
+          "size": 74272,
+          "sha256": "15b0cd2a09b291371e47b5d4c8dad819c220ff609bb3c7741e30629100039252"
+        },
+        {
+          "path": "cache/151510_svg2000/barcodes.npy",
+          "size": 333776,
+          "sha256": "afb7ae4dcf5fb98a101dbd2cd40f0e37bb54e5c524147313f0507db816fd9aa5"
+        },
+        {
+          "path": "cache/151510_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "2c1e8773e8b7256c313778998c735473f4039c3e75b065734354df24d77b43de"
+        },
+        {
+          "path": "labels/151510.csv",
+          "size": 128578,
+          "sha256": "b6f0ed701d9bd52e6eb5e7a231783d0192e1d71de3b076dcd8fbd94451e3dd19"
+        },
+        {
+          "path": "graphs/151510/weighted_positive.npz",
+          "size": 78984,
+          "sha256": "088777019c9f2ba4a5d252a1d1aabe7885fcff65bfc044bce7bea3f307281fed"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151510-ncut-ot-e3.zip"
+    },
+    {
+      "slice": "151669",
+      "name": "dlpfc-151669-ncut-ot-e3.zip",
+      "size": 36800055,
+      "sha256": "01a1b155e9c1c0c0789b6fb8733d82bfdd61facf03e7b4759ac61b1234d039ae",
+      "spots": 3661,
+      "labeled_spots": 3636,
+      "clusters": 5,
+      "members": [
+        {
+          "path": "raw/DLPFC_151669.h5ad",
+          "size": 108625433,
+          "sha256": "fe3e8ee6d6b1a82cd20d3ce522cddc4c40ec14d54eefdf4ac84f442379451a33"
+        },
+        {
+          "path": "cache/151669_svg2000/X.npy",
+          "size": 29288128,
+          "sha256": "8853dd11ee474798c9af26d7effdb16a17b37ce8fc9316404e3c1e13374c1cf9"
+        },
+        {
+          "path": "cache/151669_svg2000/B.npz",
+          "size": 4465280,
+          "sha256": "6103b590ba87908cbb6a6efc1b923557c52ce54dcbf2fea52892686feb4af266"
+        },
+        {
+          "path": "cache/151669_svg2000/coords.npy",
+          "size": 58704,
+          "sha256": "d0117f1fa3aa401c6a81373aa24ea9f5b7f5423db089cb046c7bed268a328e64"
+        },
+        {
+          "path": "cache/151669_svg2000/barcodes.npy",
+          "size": 263720,
+          "sha256": "e94d6ec3ecb17e7c57666051a259d005e60e6e37ea62ce5ea0a580877d7e4cec"
+        },
+        {
+          "path": "cache/151669_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "dd64bd2517e853c742a962d7d83f8ac9dea36721ddaeed611429c848e0362200"
+        },
+        {
+          "path": "labels/151669.csv",
+          "size": 101202,
+          "sha256": "e577bea0b8153863af1fca16254c1bab92bc407af5d04e190bcf4721702d4f84"
+        },
+        {
+          "path": "graphs/151669/weighted_positive.npz",
+          "size": 60548,
+          "sha256": "d8edb4cba9ac355257f6863929ac619322ad28b61b1a9bcab9f7392ea156ff1a"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151669-ncut-ot-e3.zip"
+    },
+    {
+      "slice": "151670",
+      "name": "dlpfc-151670-ncut-ot-e3.zip",
+      "size": 34081047,
+      "sha256": "e6d8c4bc9c76aaba5bd3845021e458d6979b665b936e7ae6ef0692ebb362ea24",
+      "spots": 3498,
+      "labeled_spots": 3484,
+      "clusters": 5,
+      "members": [
+        {
+          "path": "raw/DLPFC_151670.h5ad",
+          "size": 102754118,
+          "sha256": "e6df46a6fbb1518e52242740c69823a04492054bb2db37bc7ee9d2840acbca6d"
+        },
+        {
+          "path": "cache/151670_svg2000/X.npy",
+          "size": 27984128,
+          "sha256": "6a0c5f27d747e123c9f6a7d62fc8ef15ab1aa7dd57c594b5352077d6f98d5e1a"
+        },
+        {
+          "path": "cache/151670_svg2000/B.npz",
+          "size": 4075163,
+          "sha256": "5803b713457bcc812525b2e03167215af5118093cb287e21b062ea073bb59d94"
+        },
+        {
+          "path": "cache/151670_svg2000/coords.npy",
+          "size": 56096,
+          "sha256": "a827e99bcf69a759d1f454ba74605d441d9b647256d4828121f0ca9142d71453"
+        },
+        {
+          "path": "cache/151670_svg2000/barcodes.npy",
+          "size": 251984,
+          "sha256": "44f0da0b4807ed3367cfe05f4d8cf6819b993bd1d48298b294e0bb46dafbfb68"
+        },
+        {
+          "path": "cache/151670_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "19d2fe6b60f3c08f1896258772ed2acac975e3c363fdf246c682bd67edd50cbd"
+        },
+        {
+          "path": "labels/151670.csv",
+          "size": 96820,
+          "sha256": "0426029a4b4640834f2d009d2cbd161506c27ff4695b97b5d2afe09bcaa4b61b"
+        },
+        {
+          "path": "graphs/151670/weighted_positive.npz",
+          "size": 58354,
+          "sha256": "78acb6853e98396574d3310441dea3a7359e8f904ed995cb44e4d4fa4ff17930"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151670-ncut-ot-e3.zip"
+    },
+    {
+      "slice": "151671",
+      "name": "dlpfc-151671-ncut-ot-e3.zip",
+      "size": 41240443,
+      "sha256": "2ffca835d2534d7af6d2575828f8f1f09b6823c79dc682293abfcac446305b83",
+      "spots": 4110,
+      "labeled_spots": 4093,
+      "clusters": 5,
+      "members": [
+        {
+          "path": "raw/DLPFC_151671.h5ad",
+          "size": 117049626,
+          "sha256": "ca160bdad48abaafc26a7c561497cd7ca23665f4ddb210233bc56bd454c02301"
+        },
+        {
+          "path": "cache/151671_svg2000/X.npy",
+          "size": 32880128,
+          "sha256": "067d5b56801d06dbb55a72f48e58c3953042b819b09bf371d9b6f12854e86919"
+        },
+        {
+          "path": "cache/151671_svg2000/B.npz",
+          "size": 5230510,
+          "sha256": "a32734c73ba084d2ac190a3e55681f6260a738892295dc6961283ffefbe0049c"
+        },
+        {
+          "path": "cache/151671_svg2000/coords.npy",
+          "size": 65888,
+          "sha256": "dd722e36dd93da82f96ffa2184524ea361e037c0f82d3979488bb77fecf1b871"
+        },
+        {
+          "path": "cache/151671_svg2000/barcodes.npy",
+          "size": 296048,
+          "sha256": "cd54ade52e19bddd12f7e5324fedbabb6527ad883e04bf29a609b53893185470"
+        },
+        {
+          "path": "cache/151671_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "dbdd074e351d921a73d8749f0a2e2c5faeb2d2e9412d86d2de7d9c677a729a4f"
+        },
+        {
+          "path": "labels/151671.csv",
+          "size": 112735,
+          "sha256": "f33bca29fc8423e6c8b8b0a3ad63c43e3f9f6eef804995616dc31d6846fc845d"
+        },
+        {
+          "path": "graphs/151671/weighted_positive.npz",
+          "size": 68884,
+          "sha256": "6194bf095d58856a02cdc86c107330623cec3a724f67b233117578456107fda8"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151671-ncut-ot-e3.zip"
+    },
+    {
+      "slice": "151672",
+      "name": "dlpfc-151672-ncut-ot-e3.zip",
+      "size": 39437961,
+      "sha256": "cf01ee6440d458c37d2d69abddaba9164029e39d16b5b54df21944e48c19c57d",
+      "spots": 4015,
+      "labeled_spots": 3888,
+      "clusters": 5,
+      "members": [
+        {
+          "path": "raw/DLPFC_151672.h5ad",
+          "size": 112411251,
+          "sha256": "d751761690963bf0ade3c663294070203f8f4b612bd4c419b46961fbbbd5c8f6"
+        },
+        {
+          "path": "cache/151672_svg2000/X.npy",
+          "size": 32120128,
+          "sha256": "37042f841b0dfd58d0e38313f8b43e572147e980d96abc55af4c4a8d53897f30"
+        },
+        {
+          "path": "cache/151672_svg2000/B.npz",
+          "size": 4988818,
+          "sha256": "c4c770ec111dd3b24dd3519f01461b5f71a1259fda151c2a158c2a78b4a36207"
+        },
+        {
+          "path": "cache/151672_svg2000/coords.npy",
+          "size": 64368,
+          "sha256": "eefb456684edf5e195923e43e4e0280870d02d98af411e0a79c72002df423c82"
+        },
+        {
+          "path": "cache/151672_svg2000/barcodes.npy",
+          "size": 289208,
+          "sha256": "592fe686e197fc7cccc6a88fa959ececa96c6f2697453a8f82235a5983a88c1e"
+        },
+        {
+          "path": "cache/151672_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "14e554b0b2ec68f8afbed9ec9c38d356494da8c4993a46fc5fb87692ea99960b"
+        },
+        {
+          "path": "labels/151672.csv",
+          "size": 109555,
+          "sha256": "ae4587bf3c7f0605dd326bf106fc6ef5f3c7e51ed32a3838629f379118972b04"
+        },
+        {
+          "path": "graphs/151672/weighted_positive.npz",
+          "size": 67289,
+          "sha256": "9fc2fa0cc1e1a4fc68d2884d506d642c1a70d9d713d9e0e1965a58140e16b87c"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151672-ncut-ot-e3.zip"
+    },
+    {
+      "slice": "151673",
+      "name": "dlpfc-151673-ncut-ot-e3.zip",
+      "size": 41456233,
+      "sha256": "b3070f367138677858c54e3fc67d4ebda667b42ed7031383b9826d77467e9684",
+      "spots": 3639,
+      "labeled_spots": 3611,
+      "clusters": 7,
+      "members": [
+        {
+          "path": "raw/DLPFC_151673.h5ad",
+          "size": 120068315,
+          "sha256": "fd2a6e8e4622337bc2c3a79c5f908fe3c7bd0212ed7922dc157de37a5fac172b"
+        },
+        {
+          "path": "cache/151673_svg2000/X.npy",
+          "size": 29112128,
+          "sha256": "87c62fba5a5814536add255842970cadbf2eaeaee468f48e19a97545e93458e6"
+        },
+        {
+          "path": "cache/151673_svg2000/B.npz",
+          "size": 4821002,
+          "sha256": "c6b05c59c84036635183e5965d0e05839cd9608c476d7ff46146cdab8cd799c1"
+        },
+        {
+          "path": "cache/151673_svg2000/coords.npy",
+          "size": 58352,
+          "sha256": "719e7044211e0d16aa7185fc3467897be340aa9b02f9e9d3a49a3693ddbc52e0"
+        },
+        {
+          "path": "cache/151673_svg2000/barcodes.npy",
+          "size": 262136,
+          "sha256": "ddf9b85c9ebfc3406df67550ad6c8e837c3e3a6bbed4493d513f027cff4d9b9d"
+        },
+        {
+          "path": "cache/151673_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "28d4a111d383b815b99309102e2d329f78b81497025bfee8334629bde8bcd146"
+        },
+        {
+          "path": "labels/151673.csv",
+          "size": 99150,
+          "sha256": "e0d5b9583f91c01a94e2f26104c9f8e134c0b0a725b8d2988c6f2fe13f676a0b"
+        },
+        {
+          "path": "graphs/151673/weighted_positive.npz",
+          "size": 60498,
+          "sha256": "4502dbad20ad85a711954390d3db4456e6b00b8d90993b2d3a68fbd79ab18b91"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151673-ncut-ot-e3.zip"
+    },
+    {
+      "slice": "151674",
+      "name": "dlpfc-151674-ncut-ot-e3.zip",
+      "size": 46324503,
+      "sha256": "df4e6ac19433c4a6347fc2e173611a5b8eb810d4ba78d4776d81ba01d2293bd1",
+      "spots": 3673,
+      "labeled_spots": 3635,
+      "clusters": 7,
+      "members": [
+        {
+          "path": "raw/DLPFC_151674.h5ad",
+          "size": 135177381,
+          "sha256": "720efac7a847413d3dbc41baf1da1128656641b6bf4bfdd4fcb76f0e0f64686c"
+        },
+        {
+          "path": "cache/151674_svg2000/X.npy",
+          "size": 29384128,
+          "sha256": "6094c03473a2efcef834e88ddbebd1d99434997338e6f6264f1e111c80398168"
+        },
+        {
+          "path": "cache/151674_svg2000/B.npz",
+          "size": 5326415,
+          "sha256": "5d25fd244e0ee9355049f91c16998678ce6d2398914218c8f74323f6ac59e6d3"
+        },
+        {
+          "path": "cache/151674_svg2000/coords.npy",
+          "size": 58896,
+          "sha256": "1b6294d9b39c8f68abb61a577a018a513a85d8df7c52d9034dd93f62b72b9a32"
+        },
+        {
+          "path": "cache/151674_svg2000/barcodes.npy",
+          "size": 264584,
+          "sha256": "292b4d38f480d38ca366e1766edfe6d04f2a224bc7678e7c7c24689a29b08cb9"
+        },
+        {
+          "path": "cache/151674_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "3ff077edd862e781483a63b18d78e1bf79973b804a348235f665ae576d48c6c3"
+        },
+        {
+          "path": "labels/151674.csv",
+          "size": 99472,
+          "sha256": "168e4fa624b86511749db01f06bd993681674fabc6d0383c1cc118fb8b4e99ff"
+        },
+        {
+          "path": "graphs/151674/weighted_positive.npz",
+          "size": 61696,
+          "sha256": "645bd9f880437dd106facb8490ecb116cc00f1a829ec8e7b1c30ab2bea4672f3"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151674-ncut-ot-e3.zip"
+    },
+    {
+      "slice": "151675",
+      "name": "dlpfc-151675-ncut-ot-e3.zip",
+      "size": 36426336,
+      "sha256": "e1203fcf43eeceaf6bf8e7149b30164db81f8e75584bea3a37a582fa60840956",
+      "spots": 3592,
+      "labeled_spots": 3566,
+      "clusters": 7,
+      "members": [
+        {
+          "path": "raw/DLPFC_151675.h5ad",
+          "size": 107830700,
+          "sha256": "146c723413d162f42ec1e0fcfa0bf5f74de0231ebcb8e166c24870ff3c30b358"
+        },
+        {
+          "path": "cache/151675_svg2000/X.npy",
+          "size": 28736128,
+          "sha256": "52fd53a1d359ccc6dd9c72e273d45565d66cbec6fe74554ea4de07ddc6c7080b"
+        },
+        {
+          "path": "cache/151675_svg2000/B.npz",
+          "size": 4238024,
+          "sha256": "42365b49be1f57d80f5c2b629c68cdf3386a121ebbccad0c54efd7f68a1665c8"
+        },
+        {
+          "path": "cache/151675_svg2000/coords.npy",
+          "size": 57600,
+          "sha256": "4f6df0c4d67e199a2ee55d4d0fd37d5ae5a0715418f2aef565dff46610abbc5e"
+        },
+        {
+          "path": "cache/151675_svg2000/barcodes.npy",
+          "size": 258752,
+          "sha256": "612cd400769800d96ccfbf38f43853f44fb933cb97297451f20626833479bb2b"
+        },
+        {
+          "path": "cache/151675_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "ee6b5365c283d702248f250f6625edc8c3fb90910cbcb3aaed8c7bd1e1f2e5f1"
+        },
+        {
+          "path": "labels/151675.csv",
+          "size": 97153,
+          "sha256": "be5e084e76cbb36831332caa52dc95647be7754951b1d63aab09e1519ef5b4e0"
+        },
+        {
+          "path": "graphs/151675/weighted_positive.npz",
+          "size": 59683,
+          "sha256": "9d2437dd1f845a91840e41e891f108e55d6cb746f76f0774d6a6199373b2e841"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151675-ncut-ot-e3.zip"
+    },
+    {
+      "slice": "151676",
+      "name": "dlpfc-151676-ncut-ot-e3.zip",
+      "size": 36536289,
+      "sha256": "ac616e17b52eab057d4a89d1f51ba947fa479cc0e722b364e321e7466b6649aa",
+      "spots": 3460,
+      "labeled_spots": 3431,
+      "clusters": 7,
+      "members": [
+        {
+          "path": "raw/DLPFC_151676.h5ad",
+          "size": 109481688,
+          "sha256": "ebfa7afb77ac7c5faea8e2d7890169c69b77e6744d74e893bbcab8ea076dcc1e"
+        },
+        {
+          "path": "cache/151676_svg2000/X.npy",
+          "size": 27680128,
+          "sha256": "e0e988a0a06f66b66de5a652795a83b53f1db7dc607334fdabfa4a8391425e20"
+        },
+        {
+          "path": "cache/151676_svg2000/B.npz",
+          "size": 4206877,
+          "sha256": "26da4bad22a2fdf0d66cdf0f31ce9d9a0a343710b30a4cf4efb08b262201d92c"
+        },
+        {
+          "path": "cache/151676_svg2000/coords.npy",
+          "size": 55488,
+          "sha256": "9925968e77918b1bb0da2a624b7647b03a44287458efe59c752ca214ca4aa553"
+        },
+        {
+          "path": "cache/151676_svg2000/barcodes.npy",
+          "size": 249248,
+          "sha256": "48705cb58323875b82b8192969f1bc59ee51a7dda02d7cb74dbbb72f7fc5c7ad"
+        },
+        {
+          "path": "cache/151676_svg2000/genes.npy",
+          "size": 128128,
+          "sha256": "7b9e46ae9cbd77707fa2abfda9ad1da364f352e916e9a2289b2fc859feab61d7"
+        },
+        {
+          "path": "labels/151676.csv",
+          "size": 94031,
+          "sha256": "a1073a9d85cd8a512d8d0613840aab857dc279f763359694b473b73241eac65e"
+        },
+        {
+          "path": "graphs/151676/weighted_positive.npz",
+          "size": 58082,
+          "sha256": "21479e8d674b9e2afc411a9fcddda0039d4daa9bd8a95f2d31cf93fc88af0d7a"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/dlpfc12-data-v1/dlpfc-151676-ncut-ot-e3.zip"
+    }
+  ]
+}

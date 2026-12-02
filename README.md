@@ -4,6 +4,8 @@
 
 当前整理版本对应已完成的 DLPFC 12 片实验，原名“无 motif E3”，采用 200 轮表达重构预训练、一次中间 EEE 初始化和 100 轮联合训练。最终标签来自训练头 `Q.argmax`。本仓库将实验代码整理为独立 Python 模块，保留原模型和优化目标的数值实现。
 
+完整输入数据已打包到同仓库的 [DLPFC12 数据 Release](https://github.com/dongle227/bio-cluster/releases/tag/dlpfc12-data-v1)，包含12片原始H5AD、冻结SVG2000缓存、评价标签与固定空间图。[数据说明与下载](datasets/README.md)提供校验清单和自动下载命令。
+
 ## 从输入到输出
 
 ```mermaid
@@ -56,10 +58,24 @@ install.packages("mclust")
 
 ## 数据准备
 
-当前数据准备入口支持项目使用的 DLPFC 原始计数 H5AD 格式，包含 CSR 编码的 `X`、`obsm/spatial` 和 obs/var 索引。存在 `obs/in_tissue` 时按其过滤组织内 spots。原始数据请单独放在本地 `data/`。
+下载全部12片已上传数据
 
 ```bash
-python -m ncut_ot_e3.data --h5ad data/DLPFC_151507.h5ad --output data/cache/151507_svg2000
+python scripts/download_data.py
+```
+
+先下载一片进行复现
+
+```bash
+python scripts/download_data.py --slices 151507
+```
+
+脚本支持仓库的私有访问权限，可使用已保存的Git凭据或 `GH_TOKEN` / `GITHUB_TOKEN` 环境变量。解压后可以直接使用 `data/cache/151507_svg2000` 训练，评价标签位于 `data/labels/151507.csv`。
+
+需要从原始数据重新处理时，数据准备入口支持项目使用的 DLPFC 原始计数 H5AD 格式，包含 CSR 编码的 `X`、`obsm/spatial` 和 obs/var 索引。存在 `obs/in_tissue` 时按其过滤组织内 spots。下载后的原始H5AD位于 `data/raw/`。以下命令写入新的缓存目录
+
+```bash
+python -m ncut_ot_e3.data --h5ad data/raw/DLPFC_151507.h5ad --output data/rebuilt/151507_svg2000
 ```
 
 也可以直接使用已有 SVG2000 缓存。每片缓存需要
@@ -91,7 +107,7 @@ python -m ncut_ot_e3.train --input data/cache/151507_svg2000 --output outputs/15
 
 训练默认使用 2 个 CPU 线程。对于 DLPFC，151669、151670、151671、151672 的预设 K 为 5，其余八片为 7。K 是实验输入。模型为每个预训练 embedding 拟合一次 EEE，最终输出阶段使用训练头。
 
-训练脚本默认从坐标重建空间图。需要使用归档图时传入 `--graph path/to/weighted_positive.npz`，该图必须与缓存条码顺序一致。
+训练脚本默认从坐标重建空间图。使用已上传归档图时传入 `--graph data/graphs/151507/weighted_positive.npz`，该图与上传缓存的条码顺序一致。
 
 ## 输出与离线评价
 
@@ -134,8 +150,14 @@ seeds 1–3 的均值为 ARI 0.525308、NMI 0.661778。逐片逐 seed 的已完�
 | `protocol.json` | 已选基线的固定协议 |
 | `provenance.json` | 原代码与归档结果的来源和 SHA-256 |
 | `verification.json` | 本次独立入口与历史归档的核验记录 |
+| `scripts/download_data.py` | 下载已上传的12片数据并逐文件核验SHA-256 |
+| `datasets/dlpfc12-manifest.json` | 数据包和内部每个文件的大小、SHA-256与条码统计 |
+| `archive/original_layout/` | 13个原始代码文件，2274行，保留原目录关系与原文件字节 |
+| `archive/source-manifest.json` | 原始代码快照的逐文件来源、行数与SHA-256 |
 
 整理时核对了全部 12 片重建空间图，并用 151507 seed1 完整训练 200+100 轮。该片的预训练 embedding、最终 embedding、Q 概率、硬分组和逐轮联合训练数值与历史归档完全一致。核验范围见 `verification.json`。
+
+当前独立Python核心约600行。原始实现分布在训练入口、模型、目标函数、构图、评价和上游数据处理等多个文件中，原始快照共2274行。两者的对应关系见 [代码来源说明](archive/README.md)。训练日志、缓存、模型权重和重复版本会占用原工作区的大部分体积，文件大小与核心算法代码行数分别记录。
 
 ## 已知局限
 
