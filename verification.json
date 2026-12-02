@@ -1,0 +1,133 @@
+{
+  "graph_rebuild": [
+    {
+      "slice": "151507",
+      "graph_max_error": 0.0,
+      "n_spots": 4226,
+      "n_edges": 12385
+    },
+    {
+      "slice": "151508",
+      "graph_max_error": 0.0,
+      "n_spots": 4384,
+      "n_edges": 12851
+    },
+    {
+      "slice": "151509",
+      "graph_max_error": 0.0,
+      "n_spots": 4789,
+      "n_edges": 14086
+    },
+    {
+      "slice": "151510",
+      "graph_max_error": 0.0,
+      "n_spots": 4634,
+      "n_edges": 13599
+    },
+    {
+      "slice": "151669",
+      "graph_max_error": 0.0,
+      "n_spots": 3661,
+      "n_edges": 10600
+    },
+    {
+      "slice": "151670",
+      "graph_max_error": 0.0,
+      "n_spots": 3498,
+      "n_edges": 10188
+    },
+    {
+      "slice": "151671",
+      "graph_max_error": 0.0,
+      "n_spots": 4110,
+      "n_edges": 12026
+    },
+    {
+      "slice": "151672",
+      "graph_max_error": 0.0,
+      "n_spots": 4015,
+      "n_edges": 11691
+    },
+    {
+      "slice": "151673",
+      "graph_max_error": 0.0,
+      "n_spots": 3639,
+      "n_edges": 10563
+    },
+    {
+      "slice": "151674",
+      "graph_max_error": 0.0,
+      "n_spots": 3673,
+      "n_edges": 10632
+    },
+    {
+      "slice": "151675",
+      "graph_max_error": 0.0,
+      "n_spots": 3592,
+      "n_edges": 10385
+    },
+    {
+      "slice": "151676",
+      "graph_max_error": 0.0,
+      "n_spots": 3460,
+      "n_edges": 10030
+    }
+  ],
+  "status": "passed",
+  "full_training_replay": {
+    "slice": "151507",
+    "seed": 1,
+    "pretrain_epochs": 200,
+    "joint_epochs": 100,
+    "errors": {
+      "pretrain_embedding.npy": 0.0,
+      "embedding.npy": 0.0,
+      "final_Q.npy": 0.0
+    },
+    "labels_equal": true
+  },
+  "raw_h5ad_preparation": {
+    "slice": "151507",
+    "files": {
+      "X.npy": {
+        "equal": true,
+        "shape": [
+          4226,
+          2000
+        ]
+      },
+      "coords.npy": {
+        "equal": true,
+        "shape": [
+          4226,
+          2
+        ]
+      },
+      "barcodes.npy": {
+        "equal": true,
+        "shape": [
+          4226
+        ]
+      },
+      "genes.npy": {
+        "equal": true,
+        "shape": [
+          2000
+        ]
+      }
+    },
+    "bipartite_matrix_equal": true
+  },
+  "runtime": {
+    "python": "3.10.11",
+    "platform": "Windows",
+    "R": "4.6.2",
+    "mclust": "6.1.3"
+  },
+  "offline_evaluation_replay": {
+    "labeled_spots": 4221,
+    "ARI": 0.494553404624543,
+    "NMI": 0.6642410756445306,
+    "exact_match": true
+  }
+}

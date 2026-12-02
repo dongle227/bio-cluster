@@ -1,0 +1,38 @@
+{
+  "slices": [
+    "151507",
+    "151508",
+    "151509",
+    "151510",
+    "151669",
+    "151670",
+    "151671",
+    "151672",
+    "151673",
+    "151674",
+    "151675",
+    "151676"
+  ],
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "intermediate_EEE_seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "seed_pairing": "one intermediate EEE call per embedding, matching training seed",
+  "pretrain_epochs": 200,
+  "joint_epochs": 100,
+  "lambda_max": 0.005,
+  "eta": 0.5,
+  "tau": 1.0,
+  "final_predictor": "argmax Q",
+  "final_EEE_calls": 0,
+  "name": "ncut-OT E3",
+  "seed0_reference": "archived spatial_distance arm"
+}

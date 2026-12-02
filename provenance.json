@@ -1,0 +1,83 @@
+{
+  "selected_version": "ncut-OT E3; spatial_distance; 200+100; Q.argmax",
+  "code": [
+    {
+      "file": "ncut_ot_e3/model.py",
+      "source": "SpotGene_Motif_20261118/model.py",
+      "sha256": "7f903c16d2049970741e5c4561f623ac6c1a32408bb7a11cffe76519169595c2",
+      "mode": "original_code_with_normalized_text_whitespace",
+      "export_sha256": "7f903c16d2049970741e5c4561f623ac6c1a32408bb7a11cffe76519169595c2"
+    },
+    {
+      "file": "ncut_ot_e3/objectives.py",
+      "source": "ST_Motif_NCut_Sinkhorn_20261119/objectives.py",
+      "sha256": "ad17bdbeee989997bcb9b6f713e469effb44b883955d5be8b57f33c0a279e56a",
+      "mode": "original_code_with_normalized_text_whitespace",
+      "export_sha256": "ad17bdbeee989997bcb9b6f713e469effb44b883955d5be8b57f33c0a279e56a"
+    },
+    {
+      "file": "ncut_ot_e3/initialize_once.R",
+      "source": "ST_Motif_NCut_Sinkhorn_20261119/e3_no_motif_seeds123_20261121/initialize_once.R",
+      "sha256": "0a8bcd9efb73a712ec5883ff266f4965e3f65f74e0a0a0fa6b636fc48b927954",
+      "mode": "original_code_with_normalized_text_whitespace",
+      "export_sha256": "01aef2550cf65b552af4cbd015489c339842576124bff8cfecad0503a4ce03b0"
+    },
+    {
+      "file": "ncut_ot_e3/spatial.py",
+      "source": "SpotGene_Motif_20261118/motif.py",
+      "source_sha256": "aaacc428355a1816ca2aef2ad77a693cc7d4743b9786f47243721eba644ce148",
+      "mode": "original_functions_extracted",
+      "functions": [
+        "adjacency",
+        "upper",
+        "Spatial",
+        "spatial_candidates",
+        "distance_kernel"
+      ],
+      "export_sha256": "4521adaecd3886dfa304d65d1a4d89085816b2dc2a0d77bde710c7a8f0426aab"
+    },
+    {
+      "file": "ncut_ot_e3/initialization.py",
+      "source": "ST_Motif_NCut_Sinkhorn_20261119/run.py",
+      "source_sha256": "38c74473eaf2146fe4aec65f4912dc188ccf80d76908a7ae6af3291fb125898e",
+      "mode": "original_functions_extracted",
+      "functions": [
+        "initial_state"
+      ],
+      "export_sha256": "5f351ffe5324b4799e85b79e4c1b76a3119a57663db17d22ffe2cf1ac0b90ec6"
+    }
+  ],
+  "results": [
+    {
+      "file": "results/ncut_ot_e3_per_run.csv",
+      "source": "e3_no_motif_seeds123_20261121/runs/metrics.csv",
+      "sha256": "5f4ba162d5bc0550634a0adb4a01674dcc33fc1fae0f9a38ff03a9181bcd61d8"
+    },
+    {
+      "file": "results/ncut_ot_e3_per_seed.csv",
+      "source": "e3_no_motif_seeds123_20261121/runs/per_seed_means.csv",
+      "sha256": "f659058d01882158526acd9de2fedfb760cc787bfa38f3977a1f5ad868ad8ca6"
+    },
+    {
+      "file": "results/motif_eee_per_seed.csv",
+      "source": "e3_half_strength_seed34_dlpfc12/seed_means.csv",
+      "sha256": "cd54f57f507ce98733c348ae7a41514ac171e7e8833998575b29b435aefc3f47"
+    }
+  ],
+  "archived_training_entry": "ST_Motif_NCut_Sinkhorn_20261119/e3_no_motif_seeds123_20261121/study.py",
+  "archived_training_sha256": "1d169b162565861887a85f43229d0c54f8b7bf642fcad99a93916e3ae0d8a18b",
+  "comparison_sources": [
+    {
+      "source": "Codex_ST_20261108/three_loss_seed123_20261121/matched_eee/per_slice_seed.csv",
+      "sha256": "85187eb23a8f02fa8153d39d2a08a620678f262f9e7a29ad8ce355595d2db933"
+    },
+    {
+      "source": "HarveST_复现_20261110/results/DLPFC12_metrics.csv",
+      "sha256": "8fe4c7afc353ddd077dafa8e57aff3ba7efaab7c7ca359dd36e163edfb9a24be"
+    },
+    {
+      "source": "ST_Motif_NCut_Sinkhorn_20261119/e3_no_motif_initialization_audit_seed123/REPORT.md",
+      "sha256": "080497acb1637ff91adcb5de49012ffa8382f8c7f0f2b32e6085cdd4ebed555b"
+    }
+  ]
+}
