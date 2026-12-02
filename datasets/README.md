@@ -47,6 +47,16 @@ python scripts/download_data.py --verify-local
 
 数据清单见 [dlpfc12-manifest.json](dlpfc12-manifest.json)，含每片spot数、有效标签数、预设K、数据包大小和所有文件的校验值。
 
+## HBC乳腺癌数据与完成模型
+
+另有 [hbc-data-v1 Release](https://github.com/dongle227/bio-cluster/releases/tag/hbc-data-v1)，包含HBC的原始输入、冻结缓存、评价标签和seeds0–3全部完成产物。使用下列命令下载到 `data/hbc/`
+
+```bash
+python scripts/download_data.py --manifest datasets/hbc-manifest.json
+```
+
+数据清单见 [hbc-manifest.json](hbc-manifest.json)，运行说明见 [HBC实验入口](../experiments/hbc/README.md)。
+
 ## 使用上传数据训练与评价
 
 ```bash

@@ -1,0 +1,592 @@
+{
+  "repository": "dongle227/bio-cluster",
+  "tag": "hbc-data-v1",
+  "created": "2026-12-02",
+  "contents": "Human breast cancer raw inputs, SVG2000 cache, labels, all four completed runs, weights, embeddings and original experiment scripts",
+  "layout_root": "data/hbc",
+  "total_bytes": 145306533,
+  "assets": [
+    {
+      "slice": "HBC",
+      "name": "hbc-ncut-ot-e3-complete.zip",
+      "size": 145306533,
+      "sha256": "d0dbf13cc93b90b95bd77a3b0a8ca7fa6cfcd8fc0992e687ac189f25d6f2c5cb",
+      "spots": 3798,
+      "labeled_spots": 3798,
+      "clusters": 20,
+      "members": [
+        {
+          "path": "HBC_raw.h5ad",
+          "size": 47338033,
+          "sha256": "0a1a6e94a24acfc9f3e638a4a6aae7d42f0ecba4e1087c9556a2676b0db8d498"
+        },
+        {
+          "path": "metrics.csv",
+          "size": 476,
+          "sha256": "47115c77b43ac350e45a39f2ac8666d2c5aaeb6a900d72ccca416dbc1591303f"
+        },
+        {
+          "path": "phase_metrics.csv",
+          "size": 847,
+          "sha256": "1b58183aeadaa99e3dbff25103f4a5837c3701ce97890ed359ce1fe279136395"
+        },
+        {
+          "path": "prepare_hbc.py",
+          "size": 4020,
+          "sha256": "5d0066e21beee2cabf985204f049a2cdde2ab1a09c4b5a6b7a4da5ee425405ff"
+        },
+        {
+          "path": "protocol.json",
+          "size": 1200,
+          "sha256": "be9042b56dbb19996d94c8d77c0c7e990c525888f43bf63458fbd8e53306ecb3"
+        },
+        {
+          "path": "reference.csv",
+          "size": 109246,
+          "sha256": "834b28bf6e95380c4cea26dd2263a4222d679b8524172f76b52a288372292a6b"
+        },
+        {
+          "path": "REPORT.md",
+          "size": 1931,
+          "sha256": "5272e95b1bb6cf19b9da85bc24daab4e60d3205f382fdee90b454ee621e45cd0"
+        },
+        {
+          "path": "run_seeds.py",
+          "size": 2904,
+          "sha256": "911eaa9883867126d63045cb86d98b331d63c567c0be908510279a4e0e71005a"
+        },
+        {
+          "path": "summarize.py",
+          "size": 3646,
+          "sha256": "eba9ec00bd2b6d70f07393b94dd07de11886825846bff00d4a6a4b2e4e8a12e5"
+        },
+        {
+          "path": "summary.csv",
+          "size": 186,
+          "sha256": "5fd79c6f2206f08a462c58c10b788b8216270fd90c97494a310d04b08ef1587c"
+        },
+        {
+          "path": "cache/HBC_svg2000/B.npz",
+          "size": 8212003,
+          "sha256": "80c284f1c6da5f909f12f41136d56695d9baff01d994857de83204a04d731336"
+        },
+        {
+          "path": "cache/HBC_svg2000/barcodes.npy",
+          "size": 273584,
+          "sha256": "b1de68622dfb3a20328ca90b9a70d8b8d690484e4eeedf5c87d1d312a788b937"
+        },
+        {
+          "path": "cache/HBC_svg2000/coords.npy",
+          "size": 60896,
+          "sha256": "a0a8c75a7f60efdf6273bf5a016eed693d9e1cf9d89552b0e1ae1768fa400792"
+        },
+        {
+          "path": "cache/HBC_svg2000/genes.npy",
+          "size": 136128,
+          "sha256": "2d30f8fd961c1544f47a5c2c4157e582c186909dc6271eec6fbd620a5d9864e8"
+        },
+        {
+          "path": "cache/HBC_svg2000/preparation.json",
+          "size": 143,
+          "sha256": "a247597cf70d0584781557af60c3d1beb812bccccba27c6ebb534f68c9bb5de9"
+        },
+        {
+          "path": "cache/HBC_svg2000/X.npy",
+          "size": 30384128,
+          "sha256": "ee3e974674bbc2aefa1d32c4a66739f2709c059db06f6c194de501f18c309f16"
+        },
+        {
+          "path": "logs/seed0.log",
+          "size": 1279,
+          "sha256": "76e89ef251e70fcecf0ea90b31819470f9209cc2dfae6df3c83ca865b832de61"
+        },
+        {
+          "path": "logs/seed0_evaluation.log",
+          "size": 79,
+          "sha256": "3827350382296f14a04eb407542bc6e94d7759ef86fc7e4309686775aa80b355"
+        },
+        {
+          "path": "logs/seed1.log",
+          "size": 1279,
+          "sha256": "2f1d35c24acf666e37523c6990f9a597686270e4b16e2787226024051e64806b"
+        },
+        {
+          "path": "logs/seed1_evaluation.log",
+          "size": 79,
+          "sha256": "543fa0627809f4255b295fb29fb587e1815f010357863c1338f5d1f778629ff6"
+        },
+        {
+          "path": "logs/seed2.log",
+          "size": 1279,
+          "sha256": "1e1919a6073219ae7aefe624c4ec6bdd3f821dd76e03847b4a4cf19808990668"
+        },
+        {
+          "path": "logs/seed2_evaluation.log",
+          "size": 80,
+          "sha256": "65c940a41500473032ca765d34e43189a67a53e47d253da54f77f4060d97c55e"
+        },
+        {
+          "path": "logs/seed3.log",
+          "size": 1279,
+          "sha256": "0de0a3949a19556bd211695fd03d6b579fb074a0b89c733733a36f2e907e99e9"
+        },
+        {
+          "path": "logs/seed3_evaluation.log",
+          "size": 79,
+          "sha256": "90e3d103cf4768f488224e658527606c729c31573dd5f803afb088d9f41a008c"
+        },
+        {
+          "path": "raw/filtered_feature_bc_matrix.h5",
+          "size": 28201028,
+          "sha256": "b3cbb6ead60afad848ebcc07a34835613d9d2d79e416ad8300b210d9de584b65"
+        },
+        {
+          "path": "raw/HE.jpg",
+          "size": 2302416,
+          "sha256": "f22633ed387e6068b9a51683ad54339ebb4661a41136c589963179db23d593eb"
+        },
+        {
+          "path": "raw/metadata.tsv",
+          "size": 433347,
+          "sha256": "6cc253edda084c5f0cc3159b78fffa5f8e912fe3f0beba1ceb793e81956c81b5"
+        },
+        {
+          "path": "raw/spatial/aligned_fiducials.jpg",
+          "size": 1780423,
+          "sha256": "cc7cddc9269d917e9f395d06826be8cbd9cee06689c7f4209d1fe15c7a3fb490"
+        },
+        {
+          "path": "raw/spatial/detected_tissue_image.jpg",
+          "size": 1867698,
+          "sha256": "dad113d99cb5339d75c0987a105dc095042be015ba2eb837ca3aa7b83025d27d"
+        },
+        {
+          "path": "raw/spatial/full_image.tif",
+          "size": 5429892,
+          "sha256": "766f49dd7e29483f066c8a6b9235b751d1a11a66b67eba8fab5ce24c79053a0c"
+        },
+        {
+          "path": "raw/spatial/scalefactors_json.json",
+          "size": 166,
+          "sha256": "e0c079e051357928f76f98d8de0c92e6b85e33e6b1c794f13cdee3384494bcff"
+        },
+        {
+          "path": "raw/spatial/tissue_hires_image.png",
+          "size": 5760732,
+          "sha256": "74c2a7a2741e4d7a43811a01533d373154982f44dffc85d2027012d873429593"
+        },
+        {
+          "path": "raw/spatial/tissue_lowres_image.png",
+          "size": 496197,
+          "sha256": "e24b3e0c823838cce2deb6933dbd2e0632de86d29b4cd6c4dc22051c71adb816"
+        },
+        {
+          "path": "raw/spatial/tissue_positions_list.csv",
+          "size": 191224,
+          "sha256": "284f439570700a566512e469cddfb1bc59ac135b523a74c806a4fb59d41c2547"
+        },
+        {
+          "path": "runs/seed0/barcodes.npy",
+          "size": 273584,
+          "sha256": "b1de68622dfb3a20328ca90b9a70d8b8d690484e4eeedf5c87d1d312a788b937"
+        },
+        {
+          "path": "runs/seed0/centers.csv",
+          "size": 10928,
+          "sha256": "2dec05fef44000f1e40caa93e3116a1fd9c15884d08fdf8517ef12e9552bd777"
+        },
+        {
+          "path": "runs/seed0/cluster_sizes.csv",
+          "size": 163,
+          "sha256": "9c96b4e8dc05799de5a9492818fff37ac5cbc747c4bf903a41828f6d15d7d2f2"
+        },
+        {
+          "path": "runs/seed0/complete.json",
+          "size": 1415,
+          "sha256": "0887087e69adeda35202be8d8b63293bd2fa85e348df5f87eb974d15d024a3ad"
+        },
+        {
+          "path": "runs/seed0/config.json",
+          "size": 680,
+          "sha256": "f9e8de1949d80a175a97fb0f30fe16009225291565abb9293034d5a29568ddb2"
+        },
+        {
+          "path": "runs/seed0/covariance.csv",
+          "size": 17390,
+          "sha256": "58340c56dd3c04815d2e6f3476bc79a8082b5ba471c7e511db59f754a7d26c07"
+        },
+        {
+          "path": "runs/seed0/embedding.npy",
+          "size": 455888,
+          "sha256": "ea52c8bf2d14a12b4466c82da8bb3554d4b2adf1bfabda7eab3056e05a7fecc3"
+        },
+        {
+          "path": "runs/seed0/evaluation.json",
+          "size": 89,
+          "sha256": "1448db3dd33490763edb23479778d77f23900b6626f0d1c312139bfa3dc6fcdf"
+        },
+        {
+          "path": "runs/seed0/final.pt",
+          "size": 2154309,
+          "sha256": "3ce16df71f6d438256fae5fb3bd7e92e9aa6a32811fd47ae0b1a030332370d25"
+        },
+        {
+          "path": "runs/seed0/final_Q.npy",
+          "size": 303968,
+          "sha256": "42246901323710828d1773c2efe1c75d83a08d1f44f173490429cc3b2652a043"
+        },
+        {
+          "path": "runs/seed0/initialization.log",
+          "size": 236,
+          "sha256": "fd693435a5e42506d407c07669883741f04191a470073019dcf3bc97ce58cf06"
+        },
+        {
+          "path": "runs/seed0/initialization_attempt.json",
+          "size": 149,
+          "sha256": "a64254340f77fd04868cd86ae08d635e9717f806d1b22a2575a60829383fbc39"
+        },
+        {
+          "path": "runs/seed0/posterior.csv",
+          "size": 1569206,
+          "sha256": "305246e7f84da5c8088e2517c324cbcbb68ede690e82aacfbb9823041217ea62"
+        },
+        {
+          "path": "runs/seed0/predictions.csv",
+          "size": 85256,
+          "sha256": "20b31cd457aaa9aaccb318d96f7ca3364ace4102fff46bd78bfa57465d866bd7"
+        },
+        {
+          "path": "runs/seed0/pretrain.pt",
+          "size": 6307376,
+          "sha256": "51a083f6f804abc36a5894a41e1ef55c81781df643107bebb068dc06ab09d863"
+        },
+        {
+          "path": "runs/seed0/pretrain_embedding.npy",
+          "size": 455888,
+          "sha256": "7f129d17cbf3f667197cf76640488d5315983af2bfd7ea2d40fc0b6c8a6fca06"
+        },
+        {
+          "path": "runs/seed0/pretrain_trace.csv",
+          "size": 4791,
+          "sha256": "baa5fca207fbd1da31dd3983de9a00c53c100bd738875603142e8575d7c5b922"
+        },
+        {
+          "path": "runs/seed0/proportions.csv",
+          "size": 395,
+          "sha256": "52e0644c2e22f18368d376320b8c53448b0c012d66844165d4dc4081dd40ce3c"
+        },
+        {
+          "path": "runs/seed0/training.csv",
+          "size": 9994,
+          "sha256": "de77c9cdb4bef1888e372c2bfcc7ca5faeb84422e40449629b584c78258266fa"
+        },
+        {
+          "path": "runs/seed0/weighted_positive.npz",
+          "size": 62357,
+          "sha256": "9f83a3413a7c903946ecaadeae7c748338642eea9578eed107d54d57abae788c"
+        },
+        {
+          "path": "runs/seed1/barcodes.npy",
+          "size": 273584,
+          "sha256": "b1de68622dfb3a20328ca90b9a70d8b8d690484e4eeedf5c87d1d312a788b937"
+        },
+        {
+          "path": "runs/seed1/centers.csv",
+          "size": 10964,
+          "sha256": "34f64ada05fd14174ce6524ce18280c5a5b66bc343d96c1593b83c2a0738e31e"
+        },
+        {
+          "path": "runs/seed1/cluster_sizes.csv",
+          "size": 165,
+          "sha256": "b291cf88a7e62c83b14a1a6dd78eba8fe1450bf45ea74698396eca6d0755df01"
+        },
+        {
+          "path": "runs/seed1/complete.json",
+          "size": 1416,
+          "sha256": "e588f486f312663f1cbe1be6d3649f3211c516502376d1904a264d0a276ffe47"
+        },
+        {
+          "path": "runs/seed1/config.json",
+          "size": 680,
+          "sha256": "9602f018073fbfc3442afefa9359068e01a5516c28b2d2d09f9d6f8dc7cf7f6c"
+        },
+        {
+          "path": "runs/seed1/covariance.csv",
+          "size": 17390,
+          "sha256": "46ca39b49889f20fa30a72d2ec18128f2fbed348b6e886cc57bbf923c761b2cc"
+        },
+        {
+          "path": "runs/seed1/embedding.npy",
+          "size": 455888,
+          "sha256": "ef96721d522b7289dc71cc14a5112a2ca5d7eb75db852bf21aaa3cac6b3308ff"
+        },
+        {
+          "path": "runs/seed1/evaluation.json",
+          "size": 89,
+          "sha256": "f89110495067ae6c82f1e4d87be296b7144a846dea101d729d000d751ccd2ff6"
+        },
+        {
+          "path": "runs/seed1/final.pt",
+          "size": 2154309,
+          "sha256": "5d681ff28f6dc4afa8a67affbcbab803c83136c8db3152d8c5740dddf7dc7fcd"
+        },
+        {
+          "path": "runs/seed1/final_Q.npy",
+          "size": 303968,
+          "sha256": "4162b7eb8eb8fe764d96db94c704711ca4e9b01c7e0e726e2dabe71abb226bda"
+        },
+        {
+          "path": "runs/seed1/initialization.log",
+          "size": 236,
+          "sha256": "07d14f2ea025c85ce42f9b09fb03aec461cf5d99998a9232942aa000a0d63817"
+        },
+        {
+          "path": "runs/seed1/initialization_attempt.json",
+          "size": 149,
+          "sha256": "a50a26e32b55ec557c11cea565a99d972c54e45fa4799a359a81d30d53212472"
+        },
+        {
+          "path": "runs/seed1/posterior.csv",
+          "size": 1571193,
+          "sha256": "6896293c6fbfc6c62f04c1332ac5978fe3505e856eb36f0fb39cf091eb5b1248"
+        },
+        {
+          "path": "runs/seed1/predictions.csv",
+          "size": 85242,
+          "sha256": "f0dd921195f55c81bd00a64b67a2009de5bd66fa4cb3e398bf0add7c59083bca"
+        },
+        {
+          "path": "runs/seed1/pretrain.pt",
+          "size": 6307376,
+          "sha256": "099b17f0e519f9f9eba109ee7801c23ece1478b3bcfcf7d05f04075c4c9880c5"
+        },
+        {
+          "path": "runs/seed1/pretrain_embedding.npy",
+          "size": 455888,
+          "sha256": "77c3f12397730d05cd8d126759e61b1717256d0cd6466dfa417d2d5b248de4d5"
+        },
+        {
+          "path": "runs/seed1/pretrain_trace.csv",
+          "size": 4793,
+          "sha256": "2c6ae76eee7403c4cf557beb7cdfcd54b961d2dd8ba92d1356bfcdb9669ba245"
+        },
+        {
+          "path": "runs/seed1/proportions.csv",
+          "size": 397,
+          "sha256": "d1e7052351c133e7cbdbe2a2ace692a8b541a00bb0af42ba1d7c5471d268026f"
+        },
+        {
+          "path": "runs/seed1/training.csv",
+          "size": 10004,
+          "sha256": "e545dca4048ee621e6cdd4932c8a9c68d56bae44503c7649fd2ce4017de47bda"
+        },
+        {
+          "path": "runs/seed1/weighted_positive.npz",
+          "size": 62357,
+          "sha256": "9f83a3413a7c903946ecaadeae7c748338642eea9578eed107d54d57abae788c"
+        },
+        {
+          "path": "runs/seed2/barcodes.npy",
+          "size": 273584,
+          "sha256": "b1de68622dfb3a20328ca90b9a70d8b8d690484e4eeedf5c87d1d312a788b937"
+        },
+        {
+          "path": "runs/seed2/centers.csv",
+          "size": 10945,
+          "sha256": "28dca5b74ada4f5e0b0b3a3fe57473108da83a9e247a5ea6c1bc35717acc77cc"
+        },
+        {
+          "path": "runs/seed2/cluster_sizes.csv",
+          "size": 163,
+          "sha256": "3c97fdcf75a79f3ec9cecaadf201626bcef1c4c8b0454596b55bda5d90f4264e"
+        },
+        {
+          "path": "runs/seed2/complete.json",
+          "size": 1424,
+          "sha256": "57ec85c144d013da735051be2164f2a69bc9c2377de1ae3076d36a2a664e51bc"
+        },
+        {
+          "path": "runs/seed2/config.json",
+          "size": 680,
+          "sha256": "49440a168681c29aab6e247c0fadfbd39976f5268ed78eb2ce6abb26cccf0bcb"
+        },
+        {
+          "path": "runs/seed2/covariance.csv",
+          "size": 17404,
+          "sha256": "c1b573e4946142bb97bdc4d8d9b4fbba409c535aee8a49d74557db8249f52088"
+        },
+        {
+          "path": "runs/seed2/embedding.npy",
+          "size": 455888,
+          "sha256": "de2b56c5d62300cb5c8fd657bce89c62eb8dd3d13708040f46f895b82c17a925"
+        },
+        {
+          "path": "runs/seed2/evaluation.json",
+          "size": 90,
+          "sha256": "4f340099604e2ca57c02dc9affd3aa4eb1cf31ab704d9e87a21d10242411291b"
+        },
+        {
+          "path": "runs/seed2/final.pt",
+          "size": 2154309,
+          "sha256": "68e173cf1d922a1c3f0e1231cdbaf31fb56ad512f9be8e2e4520adc539647399"
+        },
+        {
+          "path": "runs/seed2/final_Q.npy",
+          "size": 303968,
+          "sha256": "4ac3469754b37465e369f30bd7d99a567de4a3166a9d9128a45f2c06be0cab45"
+        },
+        {
+          "path": "runs/seed2/initialization.log",
+          "size": 236,
+          "sha256": "cee1e3a5b4b869a33cee8e09c75f6f328886a978cf4ba6f572890262c2bef687"
+        },
+        {
+          "path": "runs/seed2/initialization_attempt.json",
+          "size": 149,
+          "sha256": "199ade0c3a2f3acc9db651c54f5f886d051a087b8630074fc4799ea34ec1c9b6"
+        },
+        {
+          "path": "runs/seed2/posterior.csv",
+          "size": 1570514,
+          "sha256": "e5b09b6d58cb1c080afb3ec0650e331fb7ee66856b7ea4c84dcf09b08bdd51aa"
+        },
+        {
+          "path": "runs/seed2/predictions.csv",
+          "size": 85389,
+          "sha256": "29bd81cd9e2fdf0609c771b5b7eeac1b17615a9f50a9eb08d572728a2ad87003"
+        },
+        {
+          "path": "runs/seed2/pretrain.pt",
+          "size": 6307376,
+          "sha256": "ef7790ed25e8e14d49cba45ba07e65b4c19829a8e66a6feff878e8e741ca80b3"
+        },
+        {
+          "path": "runs/seed2/pretrain_embedding.npy",
+          "size": 455888,
+          "sha256": "be362650cfe2f36b69a3fce4c308b57e94e1c24b4f6769bd5444a7f0dc8f61fa"
+        },
+        {
+          "path": "runs/seed2/pretrain_trace.csv",
+          "size": 4784,
+          "sha256": "1254ed90b6db761efe4636ff93aac39e762279c91460b206208f1bf4ec8f1686"
+        },
+        {
+          "path": "runs/seed2/proportions.csv",
+          "size": 398,
+          "sha256": "21b2091e0430ec7ee6b91fde423c575a22c541c58c452aa0706fdc400b44a976"
+        },
+        {
+          "path": "runs/seed2/training.csv",
+          "size": 10012,
+          "sha256": "337abbe59c5b3d952e821ad3a5fce67195a4f5be20c4f733f79bd4ab78df15d3"
+        },
+        {
+          "path": "runs/seed2/weighted_positive.npz",
+          "size": 62357,
+          "sha256": "9f83a3413a7c903946ecaadeae7c748338642eea9578eed107d54d57abae788c"
+        },
+        {
+          "path": "runs/seed3/barcodes.npy",
+          "size": 273584,
+          "sha256": "b1de68622dfb3a20328ca90b9a70d8b8d690484e4eeedf5c87d1d312a788b937"
+        },
+        {
+          "path": "runs/seed3/centers.csv",
+          "size": 10913,
+          "sha256": "8299fb13f237dd33662f07cba1d993e54abab71e9a80919d0dc347fa916623ee"
+        },
+        {
+          "path": "runs/seed3/cluster_sizes.csv",
+          "size": 164,
+          "sha256": "548744894029aebbd74267b29bfb9e382f31715eca80118d9f8d45ad07eee4b8"
+        },
+        {
+          "path": "runs/seed3/complete.json",
+          "size": 1419,
+          "sha256": "f88a3cbe781d0e2187fc43e55c40f00394242bcef76828559de3ef4de876c7f9"
+        },
+        {
+          "path": "runs/seed3/config.json",
+          "size": 680,
+          "sha256": "5d2e9283cda58e4fe8966da96d2159c1338c4b9047f511654d2f205f4b3599d7"
+        },
+        {
+          "path": "runs/seed3/covariance.csv",
+          "size": 17479,
+          "sha256": "479dcb9027f44a919c96d7527656b3b58d59e23a47868baec26f35762a2035a8"
+        },
+        {
+          "path": "runs/seed3/embedding.npy",
+          "size": 455888,
+          "sha256": "f4179c6ed8e24c6902217219e1bae576981528751bfbd3422617b0ae3c429a1a"
+        },
+        {
+          "path": "runs/seed3/evaluation.json",
+          "size": 89,
+          "sha256": "d967111c44b74c73d6d382d2e8198361bdbac51de11949a3b861f4311cb3d61e"
+        },
+        {
+          "path": "runs/seed3/final.pt",
+          "size": 2154309,
+          "sha256": "3eb38b9e42e28f68408c13994e539c5f997803f21123ab7523d596c283d8b60e"
+        },
+        {
+          "path": "runs/seed3/final_Q.npy",
+          "size": 303968,
+          "sha256": "66b3815087baffcfe1266fbe599d1d7c9ad02172443c19442c6dff2b1df2b587"
+        },
+        {
+          "path": "runs/seed3/initialization.log",
+          "size": 236,
+          "sha256": "9a118a9114a5f62d090d97c27f0357aaa964a005ab3399bbe3cce73315528c88"
+        },
+        {
+          "path": "runs/seed3/initialization_attempt.json",
+          "size": 149,
+          "sha256": "072a0bc6d43f1e6c7c2ecd91a3299664c0440ba6c27c737f49b65e881a21c828"
+        },
+        {
+          "path": "runs/seed3/posterior.csv",
+          "size": 1568118,
+          "sha256": "ca31078d98d8d2a774044b7fdfe9461a0e37bb1f9f1caeaaf61c92b53952acbb"
+        },
+        {
+          "path": "runs/seed3/predictions.csv",
+          "size": 85441,
+          "sha256": "8221894ddc5176e2c5f357b4fca74a54dc295b763b732e01cb48b42c6275d99d"
+        },
+        {
+          "path": "runs/seed3/pretrain.pt",
+          "size": 6307376,
+          "sha256": "5cf1c5b954f20fda6808109dc9ffcd78b4bd32d2cf079d0c7d0e992a2961b5fd"
+        },
+        {
+          "path": "runs/seed3/pretrain_embedding.npy",
+          "size": 455888,
+          "sha256": "0d5c7010f30304c0ad87830dcfe1de796e6912f77568d158cf06f7c8ed42c686"
+        },
+        {
+          "path": "runs/seed3/pretrain_trace.csv",
+          "size": 4780,
+          "sha256": "08b9578f550dd0e3b1250b48a249475d1faccfda5e6dec2ccbee46bfd0d241c4"
+        },
+        {
+          "path": "runs/seed3/proportions.csv",
+          "size": 397,
+          "sha256": "927a1c8aed84ae01e7be30738c65e5b92e06e47add9925df85d73ac446a3a95f"
+        },
+        {
+          "path": "runs/seed3/training.csv",
+          "size": 9999,
+          "sha256": "81a78135b1b0ae481e933f5fc92d56ed283f20128d10ad8dc4da02dffbc7cdb9"
+        },
+        {
+          "path": "runs/seed3/weighted_positive.npz",
+          "size": 62357,
+          "sha256": "9f83a3413a7c903946ecaadeae7c748338642eea9578eed107d54d57abae788c"
+        }
+      ],
+      "browser_download_url": "https://github.com/dongle227/bio-cluster/releases/download/hbc-data-v1/hbc-ncut-ot-e3-complete.zip"
+    }
+  ]
+}

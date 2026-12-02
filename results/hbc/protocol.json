@@ -1,0 +1,34 @@
+{
+  "dataset": "Human_Breast_Cancer",
+  "source_archive": "E:/xiazai/data.zip",
+  "source_member_prefix": "data/raw/Human_Breast_Cancer/",
+  "raw_spots": 3798,
+  "raw_genes": 36601,
+  "retained_spots": 3798,
+  "clusters": 20,
+  "clustering_count_policy": "20 annotated fine tissue domains; standard known-K evaluation",
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "intermediate_EEE_seed": "matches training seed; one call per run",
+  "pretrain_epochs": 200,
+  "joint_epochs": 100,
+  "lambda_max": 0.005,
+  "eta": 0.5,
+  "tau": 1.0,
+  "warmup_epochs": 20,
+  "graph": "fixed first-hop KNN6, 1.6 nearest-distance cutoff, Gaussian distance kernel",
+  "heterophily": false,
+  "external_knowledge": false,
+  "final_readout": "Q.argmax",
+  "parameters": "unchanged from selected DLPFC ncut-OT E3",
+  "training_label_access": false,
+  "source_sha256": {
+    "raw/filtered_feature_bc_matrix.h5": "b3cbb6ead60afad848ebcc07a34835613d9d2d79e416ad8300b210d9de584b65",
+    "raw/spatial/tissue_positions_list.csv": "284f439570700a566512e469cddfb1bc59ac135b523a74c806a4fb59d41c2547",
+    "raw/metadata.tsv": "6cc253edda084c5f0cc3159b78fffa5f8e912fe3f0beba1ceb793e81956c81b5"
+  }
+}

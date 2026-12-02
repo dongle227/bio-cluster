@@ -1,4 +1,4 @@
-"""Download and verify the repository's DLPFC12 release assets."""
+"""Download the repository's checked dataset and experiment release assets."""
 import argparse
 import hashlib
 import json
@@ -78,16 +78,17 @@ def unpack(archive_path, destination, members):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--slices', nargs='+', help='Optional slice IDs; defaults to all 12')
-    parser.add_argument('--destination', type=Path, default=ROOT / 'data')
+    parser.add_argument('--manifest', type=Path, default=ROOT / 'datasets/dlpfc12-manifest.json')
+    parser.add_argument('--slices', nargs='+', help='Optional dataset or slice IDs; defaults to all assets in the manifest')
+    parser.add_argument('--destination', type=Path, help='Override the manifest extraction directory')
     parser.add_argument('--verify-local', action='store_true', help='Verify existing extracted data without network access')
     args = parser.parse_args()
-    manifest = json.loads((ROOT / 'datasets/dlpfc12-manifest.json').read_text(encoding='utf-8'))
+    manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
     requested = set(args.slices or [a['slice'] for a in manifest['assets']])
     assets = [a for a in manifest['assets'] if a['slice'] in requested]
     if len(assets) != len(requested):
-        parser.error('Unknown DLPFC slice')
-    destination = args.destination.resolve()
+        parser.error('Unknown dataset or slice ID')
+    destination = (args.destination or ROOT / manifest.get('layout_root', 'data')).resolve()
     if args.verify_local:
         for asset in assets:
             if not verified_local(destination, asset['members']):

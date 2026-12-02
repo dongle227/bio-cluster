@@ -6,6 +6,8 @@
 
 完整输入数据已打包到同仓库的 [DLPFC12 数据 Release](https://github.com/dongle227/bio-cluster/releases/tag/dlpfc12-data-v1)，包含12片原始H5AD、冻结SVG2000缓存、评价标签与固定空间图。[数据说明与下载](datasets/README.md)提供校验清单和自动下载命令。
 
+HBC乳腺癌的四seed实验也已归档，包括 [实验结果](results/hbc/REPORT.md)、[运行入口](experiments/hbc/README.md) 和 [完整数据与模型Release](https://github.com/dongle227/bio-cluster/releases/tag/hbc-data-v1)。
+
 ## 从输入到输出
 
 ```mermaid
@@ -134,6 +136,8 @@ python -m ncut_ot_e3.evaluate --predictions outputs/151507/seed1/predictions.csv
 | **0–3 均值** | **0.528490** | **0.662131** |
 
 seeds 1–3 的均值为 ARI 0.525308、NMI 0.661778。逐片逐 seed 的已完成分数保存在 [results/ncut_ot_e3_per_run.csv](results/ncut_ot_e3_per_run.csv)。比较口径与其他方法结果见 [结果说明](docs/RESULTS.zh-CN.md)。
+
+HBC采用20个细分组织域、K=20，3798个spots，沿用200+100轮固定协议。seeds0–3的平均ARI为0.475896、NMI为0.672902。初始EEE的平均ARI/NMI为0.474735/0.670555。逐seed结果与预测见 [results/hbc](results/hbc)。
 
 ## 代码与验证
 
